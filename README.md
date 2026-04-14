@@ -20,6 +20,24 @@ A modern, responsive company website built with React and Vite for optimal perfo
 
 ## 🛠️ Getting Started
 
+## 📱 Preview
+
+# 1. Home
+<img width="1839" height="807" alt="image (2)" src="https://github.com/user-attachments/assets/694f25b9-af00-4e7b-98e3-2c8764a2e2ad" />
+
+# 2. About Us
+<img width="1839" height="489" alt="image" src="https://github.com/user-attachments/assets/95ab5213-f64c-4d1a-b92a-bbb1a50614d6" />
+
+# 3. Services
+<img width="1831" height="785" alt="image (1)" src="https://github.com/user-attachments/assets/a10cec33-09b4-4fe8-80ae-4141bb1ec205" />
+
+# 4. Our Team
+<img width="1836" height="565" alt="image (3)" src="https://github.com/user-attachments/assets/72dffb37-0d89-4e6a-8758-1b004a14c722" />
+
+# 5. Contact Us
+<img width="1831" height="748" alt="image (4)" src="https://github.com/user-attachments/assets/a38367ea-531c-4aa0-b6f4-d24f01394f34" />
+
+
 ### Prerequisites
 
 - Node.js (v16 or higher)
